@@ -1,0 +1,195 @@
+body {
+  font-family: Arial;
+  background-color: #fff3e0;
+  text-align: center;
+}
+
+nav a {
+  margin: 10px;
+  text-decoration: none;
+  color: brown;
+  font-weight: bold;
+}
+
+form {
+  background: white;
+  padding: 20px;
+  width: 300px;
+  margin: auto;
+}
+
+h1 {
+  color: darkred;
+}
+
+ul {
+  list-style: none;
+}
+
+li {
+  background: #ffe4e1;
+  margin: 10px;
+  padding: 10px;
+}
+
+h2 {
+  color: darkred;
+  margin-top: 30px;
+}
+
+h1 {
+  font-family: 'Georgia', serif;
+  letter-spacing: 2px;
+  color: darkred;
+}
+
+h2 {
+  font-family: 'Verdana', sans-serif;
+  text-transform: uppercase;
+  color: brown;
+}
+
+.features-title {
+  font-family: Arial, sans-serif;
+  font-size: 22px;
+  font-weight: bold;
+  color: #8b0000;
+  letter-spacing: 1px;
+}
+
+.navbar {
+  background-color: white;
+  padding: 15px;
+  text-align: center;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.navbar a {
+  background-color: #8b0000;
+  color: white;
+  padding: 10px 20px;
+  margin: 5px;
+  text-decoration: none;
+  border-radius: 20px;
+  font-weight: bold;
+}
+
+.navbar a:hover {
+  background-color: brown;
+}
+
+.about-text {
+  width: 70%;
+  margin: auto;
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+.about-text {
+  font-family: Georgia, serif;
+  font-size: 19px;
+  font-style: italic;
+  line-height: 1.8;
+  color: #5a2d2d;
+}
+
+.home-text {
+  font-family: Georgia, serif;
+  font-size: 19px;
+  font-style: italic;
+  color: #5a2d2d;
+}
+
+.features {
+  font-family: Georgia, serif;
+  font-size: 18px;
+  font-style: italic;
+  color: #5a2d2d;
+  line-height: 1.8;
+}
+
+.menu-list {
+  font-family: Georgia, serif;
+  font-size: 18px;
+  color: #5a2d2d;
+  line-height: 1.8;
+}
+
+.menu-list li {
+  margin-bottom: 8px;
+}
+
+.menu-section {
+  background-color: #fff8f0;
+  padding: 30px;
+  margin: 30px auto;
+  width: 80%;
+  border-radius: 15px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.menu-section h2 {
+  color: #8b0000;
+  font-family: Arial, sans-serif;
+}
+
+.menu-section img {
+  border-radius: 10px;
+  margin: 10px;
+}
+
+.booking-box {
+  background-color: #fff8f0;
+  width: 50%;
+  margin: 30px auto;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  font-family: Georgia, serif;
+}
+
+.booking-box input {
+  width: 100%;
+  padding: 8px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+.booking-box button {
+  background-color: #8b0000;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.booking-box button:hover {
+  background-color: #5a2d2d;
+}
+
+.booking-box input:focus {
+  outline: none;
+  border-color: #8b0000;
+  box-shadow: 0 0 5px rgba(139, 0, 0, 0.5);
+}
+
+.contact-box {
+  background-color: #fff8f0;
+  width: 60%;
+  margin: 30px auto;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  font-family: Georgia, serif;
+  font-style: italic;
+  line-height: 1.8;
+  color: #5a2d2d;
+}
+
+.about-features li {
+  font-family: Georgia, serif;
+  font-size: 19px;
+  font-style: italic;
+  color: #5a2d2d;
+}
